@@ -24,6 +24,3 @@ This repository contains lecture exercises, assignments, and the final project d
 
 ## Repository Structure (work in progress)
 - 
-
-├── final_project/
-└── requirements.txt
