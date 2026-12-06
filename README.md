@@ -2,7 +2,7 @@
 # Laboratory of Computational Physics
 
 Repository for the **Laboratory of Computational Physics** course  
-*B.Sc. in Physics — [Nome della tua Università]*  
+*B.Sc. in Physics — Università di Roma La Sapienza*  
 **Academic Year:** 2024/2025 *(oppure il tuo anno accademico)*
 
 ---
